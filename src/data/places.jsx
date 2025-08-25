@@ -1,5 +1,11 @@
 // Lieux par catégorie (multi‑pays, avec le Bénin)
 // id, category, name, image, address, contact, location { lat, lng }
+import BarImg from '../assets/bar.png';
+import Bar2Img from '../assets/bell.png';
+import Bar3Img from '../assets/chi1.jpg';
+import Bar4Img from '../assets/chi2.jpg';
+import Bar5Img from '../assets/chi3.jpeg';
+import Bar6Img from '../assets/chi4.png';
 
 export const BARS = [
   {
@@ -27,8 +33,7 @@ export const BARS = [
     id: "bar-osu-garden",
     category: "bar",
     name: "Osu Garden Bar",
-    image:
-      "https://images.unsplash.com/photo-1527168027773-0cc890c4f42b?q=80&w=1600&auto=format&fit=crop",
+    image:BarImg,
     address: "Oxford St, Osu, Accra, Ghana",
     contact: "+233205551234",
     location: { lat: 5.6037, lng: -0.187 },
@@ -48,8 +53,7 @@ export const BARS = [
     id: "bar-ganhi-taproom",
     category: "bar",
     name: "Ganhi Taproom",
-    image:
-      "https://images.unsplash.com/photo-1527165485814-9ef0ef45c3ca?q=80&w=1600&auto=format&fit=crop",
+    image:Bar2Img,
     address: "Boulevard de la Marina, Quartier Ganhi, Cotonou, Bénin",
     contact: "+22997004567",
     location: { lat: 6.369, lng: 2.431 },
@@ -72,7 +76,7 @@ export const CHICHAS = [
     category: "chicha",
     name: "Atlas Shisha Casablanca",
     image:
-      "https://images.unsplash.com/photo-1544378730-8b5104b88c72?q=80&w=1600&auto=format&fit=crop",
+      Bar3Img,
     address: "Bd Mohammed V, Casablanca, Maroc",
     contact: "+212661223344",
     location: { lat: 33.5731, lng: -7.5898 },
@@ -92,7 +96,7 @@ export const CHICHAS = [
     category: "chicha",
     name: "Beirut Cloud",
     image:
-      "https://images.unsplash.com/photo-1532635223-4e0e2c7856a9?q=80&w=1600&auto=format&fit=crop",
+      Bar4Img,
     address: "VGE, Marcory, Abidjan, Côte d’Ivoire",
     contact: "+2250750789012",
     location: { lat: 5.317, lng: -4.008 },
@@ -102,7 +106,7 @@ export const CHICHAS = [
     category: "chicha",
     name: "Palmeraie Shisha",
     image:
-      "https://images.unsplash.com/photo-1540194011462-7c3b6203f34f?q=80&w=1600&auto=format&fit=crop",
+      Bar6Img,
     address: "Palmeraie, Marrakech, Maroc",
     contact: "+212662334455",
     location: { lat: 31.6295, lng: -7.9811 },
@@ -113,7 +117,7 @@ export const CHICHAS = [
     category: "chicha",
     name: "Marina Shisha Ganhi",
     image:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1600&auto=format&fit=crop",
+     Bar5Img,
     address: "Boulevard de la Marina, Ganhi, Cotonou, Bénin",
     contact: "+22996990011",
     location: { lat: 6.368, lng: 2.431 },
